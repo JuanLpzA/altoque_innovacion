@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img" aria-labelledby="title desc">
+<title id="title">Altoque</title><desc id="desc">Plataforma de reportes ciudadanos para Chiclayo</desc>
+<defs>
+ <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#103c43"/><stop offset="1" stop-color="#126f70"/></linearGradient>
+ <pattern id="map" width="72" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)"><path d="M0 12H72M18 0V64M53 12V64M18 43H72" stroke="#8ed8c5" stroke-opacity=".18" stroke-width="3" fill="none"/></pattern>
+</defs>
+<rect width="1100" height="360" rx="24" fill="url(#sky)"/>
+<rect width="1100" height="360" rx="24" fill="url(#map)"/>
+<path d="M0 335C208 307 374 365 568 329S911 300 1100 326V360H0Z" fill="#1b8580"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <rect x="52" y="42" width="245" height="30" rx="15" fill="#21575b" stroke="#5a9b91"/>
+ <circle cx="71" cy="57" r="5" fill="#ffcc72"/>
+ <text x="84" y="62" font-size="12" font-weight="700" letter-spacing="1.1" fill="#e1f5ed">CHICLAYO · CIUDADANÍA</text>
+ <text x="48" y="159" font-size="78" font-weight="700" letter-spacing="-3" fill="#ffffff">Altoque</text>
+ <text x="53" y="204" font-size="25" font-weight="600" fill="#e4faf2">Reportes ciudadanos y gestión municipal</text>
+ <text x="53" y="239" font-size="18" fill="#bce4d8">Una plataforma para comunicar incidencias y seguir su atención.</text>
+ <rect x="53" y="272" width="181" height="34" rx="17" fill="#ffcf78"/>
+ <text x="72" y="294" font-size="14" font-weight="700" fill="#173b41">Innovación cívica</text>
+</g>
+<g transform="translate(765 35)">
+ <ellipse cx="142" cy="257" rx="139" ry="48" fill="#0e5055" opacity=".5"/>
+ <path d="M8 227L143 165 279 222 144 287Z" fill="#7bc6ab" stroke="#b6e6cf" stroke-width="2"/>
+ <path d="M25 224L142 173 262 222 144 275Z" fill="#52aa98"/>
+ <path d="M45 217L162 267M83 198L203 249M120 182L241 234M63 241L184 186M105 258L226 204" stroke="#a2d8bf" stroke-width="7" fill="none"/>
+ <g stroke-linejoin="round" stroke-width="1.5">
+  <path d="M48 188L77 202V225L48 211Z" fill="#f7be70"/><path d="M48 188L66 180 95 194 77 202Z" fill="#ffe1a1"/><path d="M77 202L95 194V217L77 225Z" fill="#d48b50"/>
+  <path d="M179 190L205 202V227L179 215Z" fill="#f0a78a"/><path d="M179 190L197 182 223 194 205 202Z" fill="#ffcfad"/><path d="M205 202L223 194V219L205 227Z" fill="#cb785f"/>
+ </g>
+ <path d="M141 25C105 25 83 51 83 80c0 41 58 93 58 93s58-52 58-93c0-29-22-55-58-55Z" fill="#ffca70" stroke="#ffe2a8" stroke-width="3"/>
+ <circle cx="141" cy="79" r="24" fill="#135b60"/>
+ <path d="M129 79l9 9 16-19" fill="none" stroke="#d8f7e8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+ <g fill="#227762" stroke="#b6e6cf" stroke-width="1.5"><circle cx="32" cy="227" r="9"/><circle cx="244" cy="218" r="11"/></g>
+</g>
+</svg>
